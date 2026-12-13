@@ -69,3 +69,4 @@ The plugin plays its recorded acoustic kits, but the mixer lets you blend close 
 Shreddage Drums is a product of Impact Soundworks. Windows and VST are trademarks of their respective owners. This page is an independent quick-start guide and is not affiliated with Impact Soundworks.
 
 <!-- m:d5c0caaaef -->
+
